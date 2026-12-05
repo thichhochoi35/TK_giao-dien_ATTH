@@ -1,0 +1,16 @@
+{
+  "version": "1.0",
+  "generated_at": "2026-12-02T09:00:00+07:00",
+  "is_mock": true,
+  "scenarios": [
+    "ALERT_LEVEL_1",
+    "ALERT_LEVEL_2_ESCALATION_EXHAUSTED",
+    "ALERT_LEVEL_3_ESCALATED",
+    "ALERT_LEVEL_4_ACKNOWLEDGED",
+    "CAMERA_OFFLINE_AND_DEGRADED",
+    "ZONE_DEGRADED",
+    "SIGNAL_SHADOW_MODE",
+    "AI_NODE_OVERLOADED"
+  ],
+  "note": "Toàn bộ dữ liệu mẫu chi tiết hợp lệ OpenAPI nằm tại /src/data/fixtures.ts với is_mock: true, ngôn ngữ trung tính, không ảnh người thật, không mật khẩu camera."
+}
